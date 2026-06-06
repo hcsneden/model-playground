@@ -1,0 +1,37 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.25;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+/* Each variant pairs a light background with a darker text tone for contrast. */
+.default {
+  background: #f0f2f5;
+  color: #344054;
+}
+
+.brand {
+  background: #f0f4ff;
+  color: #2136ab;
+}
+
+.success {
+  background: #ecfdf3;
+  color: #027a48;
+}
+
+.warning {
+  background: #fffaeb;
+  color: #b54708;
+}
+
+.error {
+  background: #fef3f2;
+  color: #b42318;
+}

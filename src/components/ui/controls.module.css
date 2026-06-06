@@ -1,0 +1,88 @@
+/* Shared styles for TextInput, SelectInput, and DatePicker. */
+
+.control {
+  width: 100%;
+  font-family: inherit;
+  color: var(--cf-color-text);
+  background: var(--cf-color-bg);
+  border: 1px solid var(--cf-color-border);
+  border-radius: var(--cf-radius-md);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.control::placeholder {
+  color: var(--cf-color-text-muted);
+}
+
+.control:focus {
+  outline: none;
+  border-color: var(--cf-color-brand);
+  box-shadow: 0 0 0 2px var(--cf-color-brand-light);
+}
+
+.control:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: var(--cf-color-surface);
+}
+
+/* Error state */
+.error {
+  border-color: var(--cf-color-error);
+}
+
+.error:focus {
+  border-color: var(--cf-color-error);
+  box-shadow: 0 0 0 2px #fef3f2;
+}
+
+/* Sizes */
+.sm {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.md {
+  padding: 9px 12px;
+  font-size: 14px;
+}
+
+.lg {
+  padding: 12px 14px;
+  font-size: 16px;
+}
+
+/* Width override — fullWidth is the default via .control. */
+.auto {
+  width: auto;
+}
+
+/* TextInput multiline */
+.textarea {
+  min-height: 80px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+/* SelectInput — custom chevron */
+.select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23586070' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 14px;
+  cursor: pointer;
+}
+
+/* DatePicker */
+.dateInput::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 150ms ease;
+}
+
+.dateInput::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}

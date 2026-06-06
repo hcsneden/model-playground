@@ -1,0 +1,32 @@
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--cf-color-text);
+  cursor: pointer;
+}
+
+.option.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  margin-top: 1px;
+  accent-color: var(--cf-color-brand);
+  cursor: inherit;
+}
+
+.group.error .checkbox {
+  outline: 1px solid var(--cf-color-error);
+  outline-offset: 1px;
+}

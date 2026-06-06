@@ -1,0 +1,45 @@
+.section {
+  margin-bottom: 32px;
+}
+
+.header {
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--cf-color-text);
+}
+
+.description {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--cf-color-text-muted);
+}
+
+/* Two-column grid; FormField declares its span via data-width. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.grid > [data-width='full'] {
+  grid-column: 1 / -1;
+}
+
+.grid > [data-width='half'] {
+  grid-column: span 1;
+}
+
+/* Collapse to a single column on narrow screens. */
+@media (max-width: 560px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid > * {
+    grid-column: 1 / -1;
+  }
+}
